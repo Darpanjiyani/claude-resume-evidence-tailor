@@ -178,3 +178,7 @@ The role and industry profiles in `references/` are written for my own backgroun
 - Change the output file name pattern in `SKILL.md`.
 
 My real Evidence Bank is not in this repository. The version here is a blank template.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
